@@ -8,25 +8,24 @@ TODO
 TODO
 #### Dictaphone
 TODO
-
 ### Records
 TODO
 
-### Preferences
-#### Recorder
-#### Call filters
-#### Audio
-#### Replay
-#### Storage
-#### Purge
-#### Logging
-#### Notifications
-#### Splash screen
-#### Theme
-#### Language
+## Preferences
+### Recorder
+### Call filters
+### Audio
+### Replay
+### Storage
+### Purge
+### Logging
+### Notifications
+### Splash screen
+### Theme
+### Language
 
-### Logbook
+## Logbook
 TODO
 
-### About
+## About
 TODO
