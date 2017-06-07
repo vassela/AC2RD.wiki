@@ -13,7 +13,17 @@ TODO
 TODO
 
 ### Preferences
-TODO
+#### Recorder
+#### Call filters
+#### Audio
+#### Replay
+#### Storage
+#### Purge
+#### Logging
+#### Notifications
+#### Splash screen
+#### Theme
+#### Language
 
 ### Logbook
 TODO
