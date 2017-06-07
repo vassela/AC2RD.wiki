@@ -1,7 +1,7 @@
 Welcome to the AC2RD wiki!
 
 # User manual
-[[Link Text|User-manual]]
+[[click me|User-manual]]
 
 # Developer guide
-[[Link Text|Developer-guide]]
+[[click me|Developer-guide]]
