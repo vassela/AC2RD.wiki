@@ -1,33 +1,31 @@
-# User manual
-
-## Main menu
-### Home
-#### General state
+# Main menu
+## Home
+### General state
 TODO
-#### Call recorder
+### Call recorder
 TODO
-#### Dictaphone
+### Dictaphone
 TODO
-### Records
+## Records
 TODO
 
-## Preferences
-### Recorder
-### Call filters
-### Audio
-### Replay
-### Storage
-### Purge
-### Logging
-### Notifications
-### Splash screen
-### Theme
-### Language
+# Preferences
+## Recorder
+## Call filters
+## Audio
+## Replay
+## Storage
+## Purge
+## Logging
+## Notifications
+## Splash screen
+## Theme
+## Language
 
-## Logbook
+# Logbook
 TODO
 
-## About
+# About
 TODO
 
-## Widget
+# Widget
