@@ -1,4 +1,4 @@
-Welcome to the AC2RD user manual !
+# User manual
 
 ## Main menu
 ### Home
@@ -29,3 +29,5 @@ TODO
 
 ## About
 TODO
+
+## Widget
