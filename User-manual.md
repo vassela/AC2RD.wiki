@@ -1,4 +1,4 @@
-Welcome to the AC2RD wiki!
+Welcome to the AC2RD user manual !
 
 ## Main menu
 ### Home
