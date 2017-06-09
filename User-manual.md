@@ -1,5 +1,7 @@
 # Main menu
+The main menu is divided into two tabs. A Home tab to monitor the software, and a Records tab for accessing phone and voice recordings.
 ## Home
+The Home tab allows you to monitor the software (visualization of important information, and access to shortcuts on the main functionalities of the software).
 ### General state
 The general state returns information about the recorder status, the ongoing action, the storage path, and the available space.
 #### Recorder status
