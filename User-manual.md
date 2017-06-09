@@ -11,7 +11,11 @@ Storage indicates the storage path of the records.
 #### Available space
 Available space indicates via a progress bar the available space on the phone memory.
 ### Call recorder
-TODO
+Call recorder allows the call recorder to be activated / deactivated. It also indicates the status of the phone call.
+#### Activation
+The switch enables / disables the call recorder.
+#### Call status
+The call status can be free, ringing, or off hook.
 ### Dictaphone
 TODO
 ## Records
