@@ -17,7 +17,11 @@ The switch enables / disables the call recorder.
 #### Call status
 The call status can be free, ringing, or off hook.
 ### Dictaphone
-TODO
+Dictaphone is composed of two buttons: one to start a voice recording, the other to stop the current voice recording.
+#### Launch
+Starts a new voice recording (if no recording is in progress).
+#### Stop
+Stops the current voice recording (if it exists).
 ## Records
 TODO
 
