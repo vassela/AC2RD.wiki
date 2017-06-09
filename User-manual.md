@@ -1,7 +1,15 @@
 # Main menu
 ## Home
 ### General state
-TODO
+The general state returns information about the recorder status, the ongoing action, the storage path, and the available space.
+#### Recorder status
+The recorder status is either inactive or in recording mode.
+#### Ongoing action
+The ongoing action can be an incoming call, an outgoing call, the dictaphone, or nothing.
+#### Storage
+Storage indicates the storage path of the records.
+#### Available space
+Available space indicates via a progress bar the available space on the phone memory.
 ### Call recorder
 TODO
 ### Dictaphone
