@@ -30,7 +30,16 @@ Starts a new voice recording (if no recording is in progress).
 #### Stop
 Stops the current voice recording (if it exists).
 ## Records
-TODO
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_actions.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_actions.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_info.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_info.png" align="center" height="300" width="180" ></a>
+
+# Replayer
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_lines.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_lines.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_bars.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_bars.png" align="center" height="300" width="180" ></a>
 
 # Preferences
 The software settings can be accessed via the sliding bar of the main menu. Through this section, you can set your software as you wish.
@@ -50,6 +59,11 @@ This option activates the call filters.
 ### Shake to record
 This option allows recording when the phone shake.
 ### Filters definition
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_actions.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_actions.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_info.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_info.png" align="center" height="300" width="180" ></a>
+
 This option defines the call filter
 ## Audio
 ### Audio source
@@ -91,8 +105,25 @@ This option enables the splash screen when the software is launched.
 ## Theme
 ### Define the theme
 This option allows you to define the theme of the software.
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_with_dark_action_bar.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_with_dark_action_bar.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_dark.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_dark.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light.png" align="center" height="300" width="180" ></a>
+
 ### Define the theme color
 This option allows you to define the theme color to be used in the software.
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_blue.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_blue.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_blue.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_blue.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_purple.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_purple.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_purple.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_purple.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_green.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_green.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_green.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_green.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_orange.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_orange.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_orange.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_orange.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_red.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_light_red.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_red.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_theme_red.png" align="center" height="300" width="180" ></a>
+
 ## Language
 ### Define the language
 This option is used to define the language to be used in the software.
@@ -104,3 +135,7 @@ TODO
 TODO
 
 # Widget
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_phone.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_phone.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_dictaphone.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_dictaphone.png" align="center" height="300" width="180" ></a>
