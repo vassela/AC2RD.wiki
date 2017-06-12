@@ -9,7 +9,7 @@ This page appears after the splash screen, the first time you launch AC2RD. It d
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_terms_of_use.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_terms_of_use.png" align="center" height="300" width="180" ></a>
 
 # Main menu
-The main menu is divided into two tabs. A Home tab to monitor the software, and a Records tab for accessing phone and voice recordings. In addition, the main menu gives access to a sliding bar (on the left) redirecting to the software settings, the logbook, the about page, or closing the software.
+This is the main menu of AC2RD. It is divided into two tabs : a Home tab to monitor the software, and a Records tab for accessing phone and voice recordings. In addition, the main menu gives access to a sliding bar (on the left) redirecting to the software settings, the logbook, the about page, or closing the software.
 
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png" align="center" height="300" width="180" ></a>
