@@ -40,7 +40,7 @@ Starts a new voice recording (if no recording is in progress).
 #### Stop
 Stops the current voice recording (if it exists).
 ## Records
-The Records page provides access to phone and voice records. It is possible to sort these records by type, or by date. A simple click gives you access to a list of possible actions: replay the recording, add a description, lock / save the recording, and delete the recording (if it is not locked). A long click displays detailed information about the selected record.
+The Records tab provides access to phone and voice records. It is possible to sort these records by type, or by date. A simple click gives you access to a list of possible actions: replay the recording, add a description, lock / save the recording, and delete the recording (if it is not locked). A long click displays detailed information about the selected record.
 
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_actions.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_actions.png" align="center" height="300" width="180" ></a>
