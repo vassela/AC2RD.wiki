@@ -47,7 +47,6 @@ The Records tab provides access to phone and voice records. It is possible to so
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_info.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records_info.png" align="center" height="300" width="180" ></a>
 
 # Replayer
-
 The replayer is accessible via the Records tab, when a phone or voice records is selected for replay. On this page, it is possible to perform the classic play / pause commands, but also to position the start of the replay where you want via the seekbar. When the replay is launched, an audio spectrum is displayed (if enabled).
 
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer.png" align="center" height="300" width="180" ></a>
@@ -148,7 +147,9 @@ TODO
 TODO
 
 # Widget
+Like the Home tab, the widget allows you to view important information : the ongoing action which can be "record in progress" (on an incoming call, an outgoing call, or with the use of the dictaphone), or "no action in progress", the available space on the phone memory, and the call recorder status. It also includes shortcuts allowing the use of the dictaphone, and access to the list of call / voice records.
 
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_phone.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_phone.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_dictaphone.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_widget_recording_dictaphone.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png" align="center" height="300" width="180" ></a>
