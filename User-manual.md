@@ -48,6 +48,8 @@ The Records tab provides access to phone and voice records. It is possible to so
 
 # Replayer
 
+The replayer is accessible via the Records tab, when a phone or voice records is selected for replay. On this page, it is possible to perform the classic play / pause commands, but also to position the start of the replay where you want via the seekbar. When the replay is launched, an audio spectrum is displayed (if enabled).
+
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_lines.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_lines.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_bars.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_replayer_bars.png" align="center" height="300" width="180" ></a>
