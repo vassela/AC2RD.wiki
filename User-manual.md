@@ -33,6 +33,15 @@ Stops the current voice recording (if it exists).
 TODO
 
 # Preferences
+The software settings can be accessed via the sliding bar of the main menu. Through this section, you can set your software as you wish.
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_1.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_1.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_2.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_2.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_3.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_3.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_4.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_4.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_5.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_5.png" align="center" height="300" width="180" ></a>
+
 ## Recorder
 This option activates the call recording service.
 ## Call filters
