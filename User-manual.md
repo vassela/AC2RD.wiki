@@ -1,9 +1,9 @@
 # Main menu
 The main menu is divided into two tabs. A Home tab to monitor the software, and a Records tab for accessing phone and voice recordings. In addition, the main menu gives access to a sliding bar (on the left) redirecting to the software settings, the logbook, the about page, or closing the software.
 
-<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home.png" align="center" height="200" width="120" ></a>
-<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png" align="center" height="200" width="120" ></a>
-<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png" align="center" height="200" width="120" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_home_slide_menu.png" align="center" height="300" width="180" ></a>
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_records.png" align="center" height="300" width="180" ></a>
 
 ## Home
 The Home tab allows you to monitor the software (visualization of important information, and access to shortcuts on the main functionalities of the software). It is divided into 3 categories: general state, call recorder, and dictaphone.
