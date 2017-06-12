@@ -1,3 +1,13 @@
+# Splash screen
+This is the entry point of the software. This page appears when you launch AC2RD.
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_splashscreen.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_splashscreen.png" align="center" height="300" width="180" ></a>
+
+# Terms of use
+This page appears after the splash screen, the first time you launch AC2RD. It describes the terms of use of the software. You must accept them to access all the features of AC2RD.
+
+<a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_terms_of_use.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_terms_of_use.png" align="center" height="300" width="180" ></a>
+
 # Main menu
 The main menu is divided into two tabs. A Home tab to monitor the software, and a Records tab for accessing phone and voice recordings. In addition, the main menu gives access to a sliding bar (on the left) redirecting to the software settings, the logbook, the about page, or closing the software.
 
