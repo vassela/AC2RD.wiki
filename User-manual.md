@@ -64,19 +64,19 @@ The software settings can be accessed via the sliding bar of the main menu. Thro
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_5.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_preferences_5.png" align="center" height="300" width="180" ></a>
 
 ## Recorder
-This option activates the call recording service.
+This option activates the call recording service. If this option is enabled,, all incoming / outgoing calls will be automatically recorded by AC2RD.
 ## Call filters
 ### Activate call filters
-This option activates the call filters.
+This option activates the call filters. All calls will not be recorded, but only those that are defined in the filters.
 ### Shake to record
-This option allows recording when the phone shake.
+This option allows recording when the phone shake, and the received / transmitted call is not set in the call filters.
 ### Filters definition
+This option defines the call filter. It is possible to add contacts to be recorded automatically, and contacts to never record.
 
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_actions.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_actions.png" align="center" height="300" width="180" ></a>
 <a href="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_info.png"><img src="https://github.com/vassela/AC2RD/blob/master/screenshots/ac2rd_call_filters_info.png" align="center" height="300" width="180" ></a>
 
-This option defines the call filter
 ## Audio
 ### Audio source
 This option defines the source of the audio stream to be recorded.
