@@ -80,11 +80,11 @@ This option defines the call filter. It is possible to add contacts to be record
 
 ## Audio
 ### Audio source
-This option defines the source of the audio stream to be recorded.
+This option defines the source of the audio stream to be recorded. It is possible to select the microphone, the Tx option for the outgoing stream only, the Rx option for the incoming stream only, the TX + Rx option for the incoming and outgoing stream, and the VoIP option for the Voice over IP.
 ### Max Volume
 This option enables volume boost.
 ### Audio format
-This option sets the audio format of records.
+This option sets the audio format of records. Four audio formats are supported by AC2RD: 3GPP, MP3, AMR, and WAV.
 ## Replay
 ### Audio spectrum
 This option allows you to configure the display of the audio spectrum during replay.
