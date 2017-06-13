@@ -66,6 +66,7 @@ The software settings can be accessed via the sliding bar of the main menu. Thro
 ## Recorder
 This option activates the call recording service. If this option is enabled,, all incoming / outgoing calls will be automatically recorded by AC2RD.
 ## Call filters
+Call filters allow you to not automatically record all phone calls, but to filter those that you want to record and replay later.
 ### Activate call filters
 This option activates the call filters. All calls will not be recorded, but only those that are defined in the filters.
 ### Shake to record
