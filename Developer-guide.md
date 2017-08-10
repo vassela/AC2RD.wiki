@@ -42,45 +42,49 @@
 
 # AC2RD:
 
-## Package .database
+## Src folder:
+
+### Package .database
 TODO
 
-## Package .filters
+### Package .filters
 TODO
 
-## Package .localizer
+### Package .localizer
 TODO
 
-## Package .main
+### Package .main
 TODO
-### Package .main.description
-### Package .main.license
-### Package .main.logger
-### Package .main.terms
+#### Package .main.description
+#### Package .main.license
+#### Package .main.logger
+#### Package .main.terms
 
-## Package .monitoring
-TODO
-
-## Package .notifier
+### Package .monitoring
 TODO
 
-## Package .purge
+### Package .notifier
 TODO
 
-## Package .receiver
+### Package .purge
 TODO
 
-## Package .recorder
+### Package .receiver
 TODO
 
-## Package .replayer
+### Package .recorder
 TODO
 
-## Package .sensor
+### Package .replayer
 TODO
 
-## Package .theme
+### Package .sensor
 TODO
 
-## Package .widget
+### Package .theme
 TODO
+
+### Package .widget
+TODO
+
+## Res folder:
