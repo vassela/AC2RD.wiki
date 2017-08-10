@@ -2,8 +2,8 @@
 1. [Installing Oracle Java JDK](#installing-oracle-java-jdk)
 2. [Installing Android SDK](#installing-android-sdk)
 3. [Building with Eclipse (with ADT Plugin)](#building-with-eclipse)
-2. [Building with Android Studio](#building-with-android-studio)
-2. [AC2RD Project](#ac2rd-project)
+4. [Building with Android Studio](#building-with-android-studio)
+5. [AC2RD Project](#ac2rd-project)
 
 **AC2RD can be built from source either using Eclipse (with ADT Plugin), or Android Studio.**
 
