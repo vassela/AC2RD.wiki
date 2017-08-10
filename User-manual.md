@@ -145,7 +145,7 @@ This option is used to define the language to be used in the software.
 The Logbook can be accessed via the sliding bar of the main menu. Through this section, you can read events related to the AC2RD software. It is possible to sort these records by importance, ou by date.
 
 # About
-TODO
+The About page can be accessed via the sliding bar of the main menu. The AC2RD software version number, license, and terms of use can be accessed via this page.
 
 # Widget
 Like the Home tab, the widget allows you to view important information : the ongoing action which can be "record in progress" (on an incoming call, an outgoing call, or with the use of the dictaphone), or "no action in progress", the available space on the phone memory, and the call recorder status. It also includes shortcuts allowing the use of the dictaphone, and access to the list of call / voice records.
