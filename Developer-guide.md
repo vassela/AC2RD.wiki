@@ -36,3 +36,6 @@
   - Select Android, and add the android-support-v7-appcompat library, then click Apply
   - Always in properties, select Java Build Path > Libraries, and uncheck Android Private Libraries, then add android-support-v4.jar and android-support-v7.jar (these files are located in the Extras directory of the Android SDK)
   - Now you can build the AC2RD software by selecting the AC2RD project in eclipse, and selecting Run > Run As > Android Application
+
+# Building with Android Studio:
+  - Coming soon
