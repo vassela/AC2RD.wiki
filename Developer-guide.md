@@ -1,6 +1,6 @@
-AC2RD can be built from source either using Eclipse (with ADT Plugin), or Android Studio.
+**AC2RD can be built from source either using Eclipse (with ADT Plugin), or Android Studio.**
 
-Prerequisites: Oracle Java JDK and Android SDK are required.
+> Prerequisites: Oracle Java JDK and Android SDK are required.
 
 # Installing Oracle Java JDK:
   - Oracle Java JDK can be downloaded here: http://www.oracle.com/technetwork/java/javase/downloads/index.html
