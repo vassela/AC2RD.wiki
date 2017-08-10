@@ -2,18 +2,18 @@
 
 > Prerequisites: Oracle Java JDK and Android SDK are required.
 
-# Installing Oracle Java JDK:
+# Installing Oracle Java JDK
   - Oracle Java JDK can be downloaded here: http://www.oracle.com/technetwork/java/javase/downloads/index.html
   - Retrieve the JDK version for your operating system, and install it (for the AC2RD project, i used java version 1.7)
 
-# Installing Android SDK:
+# Installing Android SDK
   - Android SDK can be downloaded here: http://developer.android.com/sdk/index.html
   - Retrieve the Android SDK version for your operating system, and install it
   - Launch Android SDK Manager
   - If you are behind a proxy, then you need to configure it by selecting Tools > Options in the menu
   - Select which package you want to download by selecting the checkbox and then click Install (for the AC2RD project, i select Android SDK Tools, Android SDK Platform-tools, and the SDK Platform of the latest API which is version 25, but also Android Support Repository/Library in Extras category)
 
-# Building with Eclipse (with ADT Plugin):
+# Building with Eclipse (with ADT Plugin)
   - Eclipse can be downloaded here: http://www.eclipse.org/downloads/ (for the AC2RD project, i used the following version: eclipse-SDK-4.4.2-linux-gtk downloadable here: http://archive.eclipse.org/eclipse/downloads/drops4/R-4.4.2-201502041700/)
   - ADT Plugin can be downloaded here: https://developer.android.com/studio/tools/sdk/eclipse-adt.html (for the AC2RD project, i used the following version: ADT-23.0.7 downloadable here: https://dl.google.com/android/ADT-23.0.7.zip)
   - Start Eclipse, then select Help > Install New Software
@@ -37,12 +37,12 @@
   - Always in properties, select Java Build Path > Libraries, and uncheck Android Private Libraries, then add android-support-v4.jar and android-support-v7.jar (these files are located in the Extras directory of the Android SDK)
   - Now you can build the AC2RD software by selecting the AC2RD project in eclipse, and selecting Run > Run As > Android Application
 
-# Building with Android Studio:
-  - Coming soon
+# Building with Android Studio
+> Coming soon
 
-# AC2RD:
+# AC2RD Project
 
-## Src folder:
+## Src folder
 
 ### Package .database
 TODO
@@ -87,4 +87,4 @@ TODO
 ### Package .widget
 TODO
 
-## Res folder:
+## Res folder
