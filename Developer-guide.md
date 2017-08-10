@@ -1,7 +1,7 @@
 # Table of contents
 1. [Installing Oracle Java JDK](#installing-oracle-java-jdk)
 2. [Installing Android SDK](#installing-android-sdk)
-3. [Building with Eclipse (with ADT Plugin)](#building-with-eclipse)
+3. [Building with Eclipse (with ADT Plugin)](#building-with-eclipse-with-adt-plugin)
 4. [Building with Android Studio](#building-with-android-studio)
 5. [AC2RD Project](#ac2rd-project)
 
