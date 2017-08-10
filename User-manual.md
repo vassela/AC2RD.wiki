@@ -1,3 +1,13 @@
+# Table of contents
+1. [Splash screen](#splash-screen)
+2. [Terms of use](#terms-of-use)
+3. [Main menu)](#main-menu)
+4. [Replayer](#replayer)
+5. [Preferences](#preferences)
+6. [Logbook](#logbook)
+7. [About](#about)
+8. [Widget](#widget)
+
 # Splash screen
 This is the entry point of the software. This page appears when you launch AC2RD.
 
