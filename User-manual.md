@@ -142,7 +142,7 @@ This option allows you to define the theme color to be used in the software.
 This option is used to define the language to be used in the software.
 
 # Logbook
-The LogBook can be accessed via the sliding bar of the main menu. Through this section, you can read events related to the AC2RD software. It is possible to sort these records by importance, ou by date.
+The Logbook can be accessed via the sliding bar of the main menu. Through this section, you can read events related to the AC2RD software. It is possible to sort these records by importance, ou by date.
 
 # About
 TODO
