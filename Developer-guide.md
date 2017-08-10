@@ -39,3 +39,48 @@
 
 # Building with Android Studio:
   - Coming soon
+
+# AC2RD:
+
+## Package .database
+TODO
+
+## Package .filters
+TODO
+
+## Package .localizer
+TODO
+
+## Package .main
+TODO
+### Package .main.description
+### Package .main.license
+### Package .main.logger
+### Package .main.terms
+
+## Package .monitoring
+TODO
+
+## Package .notifier
+TODO
+
+## Package .purge
+TODO
+
+## Package .receiver
+TODO
+
+## Package .recorder
+TODO
+
+## Package .replayer
+TODO
+
+## Package .sensor
+TODO
+
+## Package .theme
+TODO
+
+## Package .widget
+TODO
