@@ -1,7 +1,7 @@
 # Table of contents
 1. [Splash screen](#splash-screen)
 2. [Terms of use](#terms-of-use)
-3. [Main menu)](#main-menu)
+3. [Main menu](#main-menu)
 4. [Replayer](#replayer)
 5. [Preferences](#preferences)
 6. [Logbook](#logbook)
