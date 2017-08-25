@@ -52,7 +52,7 @@
 ## Src folder
 
 ### Package .database
-TODO
+Contains classes : DatabaseDefinition.java, DatabaseManager.java, and DatabaseProvider.java.
 
 ### Package .filters
 TODO
