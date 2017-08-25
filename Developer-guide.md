@@ -52,7 +52,7 @@
 ## Src folder
 
 ### Package .database
-Contains classes : DatabaseDefinition.java, DatabaseManager.java, and DatabaseProvider.java.
+Contains classes : DatabaseDefinition.java (defines the names of tables and columns of the database), DatabaseManager.java (contains methods for querying the database), and DatabaseProvider.java (the database provider for a SQLite database).
 
 ### Package .filters
 TODO
