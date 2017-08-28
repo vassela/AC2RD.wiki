@@ -97,6 +97,6 @@ Contains classes : **ShakeDetector.java** (methods for detecting shakes on the p
 Contains classes : **EditTextPreferenceThemeManager.java** (redefinition of the EditTextPreference class), **ListPreferenceThemeManager.java** (redefinition of the ListPreference class), and **ThemeManager.java** (class to manage the visual theme of the AC2RD software).
 
 ### Package .widget
-TODO
+Contains classes : WidgetProvider.java (provider of the AC2RD widget).
 
 ## Res folder
