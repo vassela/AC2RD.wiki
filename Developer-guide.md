@@ -64,9 +64,13 @@ Contains classes : **LocalizerManager.java** (manages the language to be used in
 ### Package .main
 Contains classes : **About.java** (PreferenceActivity displaying the licenses used by the AC2RD software as well as details about its current version.), **Home.java** (integrated into the tabhost of the Main.java class, it synthesizes the relevant information of the AC2RD software), **Preferences.java** (accessible from the slide bar, this is a PreferenceActivity allowing the setting of many options on the software), and **Records.java** (integrated into the tabhost of the Main.java class, this activity allows you to view all the records).
 #### Package .main.description
+Contains classes : Description.java (adding a text description to a record).
 #### Package .main.license
+Contains classes : License.java (accessible from About.java, this class displays the license used by the software: GNU GPL V3).
 #### Package .main.logger
+Contains classes : TelephoneCallLogger.java (accessible from the slide bar, this activity allows the display of AC2RD software logs).
 #### Package .main.terms
+Contains classes : Terms.java (accessible from About.java, this class displays the terms of use of the software).
 
 ### Package .monitoring
 TODO
