@@ -100,3 +100,4 @@ Contains classes : **EditTextPreferenceThemeManager.java** (redefinition of the 
 Contains classes : WidgetProvider.java (provider of the AC2RD widget).
 
 ## Res folder
+TODO
