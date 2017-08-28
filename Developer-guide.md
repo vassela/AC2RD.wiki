@@ -91,10 +91,10 @@ Contains classes : **RecordFileMaker.java** (creates a new recording file), **Re
 Contains classes : **Replayer.java** (activity for replaying a telephone recording), **ReplayFileDisplayer.java** (Graphical display of the visualizer), **ReplayFileReader.java** (verifies that the file to be replayed is valid), and **ReplayFileVisualizer.java** (visualizer corresponding to the replayed record).
 
 ### Package .sensor
-TODO
+Contains classes : **ShakeDetector.java** (methods for detecting shakes on the phone), **ShakeDetectorService.java** (the shake detector service), **ShakeDetectorServiceManager.java** (class to instrument the ShakeDetectorService.java class), and **IShakeDetectorService.aidl** (interface of the ShakeDetectorService.java class).
 
 ### Package .theme
-TODO
+Contains classes : **EditTextPreferenceThemeManager.java** (redefinition of the EditTextPreference class), **ListPreferenceThemeManager.java** (redefinition of the ListPreference class), and **ThemeManager.java** (class to manage the visual theme of the AC2RD software).
 
 ### Package .widget
 TODO
