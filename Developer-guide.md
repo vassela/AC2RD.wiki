@@ -73,22 +73,22 @@ Contains classes : TelephoneCallLogger.java (accessible from the slide bar, this
 Contains classes : Terms.java (accessible from About.java, this class displays the terms of use of the software).
 
 ### Package .monitoring
-Contains classes : **MonitoringManager.java** (methods for retrieving information about the use of system resources by the software), **MonitoringService.java** (resource monitoring service used by the software), **MonitoringServiceManager.java** (class to instrument the MonitoringService.java class), and **MonitoringService.aidl** (interface of the MonitoringService.java class).
+Contains classes : **MonitoringManager.java** (methods for retrieving information about the use of system resources by the software), **MonitoringService.java** (resource monitoring service used by the software), **MonitoringServiceManager.java** (class to instrument the MonitoringService.java class), and **IMonitoringService.aidl** (interface of the MonitoringService.java class).
 
 ### Package .notifier
 Contains classes : TelephoneCallNotifier.java (methods handling different software notifications).
 
 ### Package .purge
-Contains classes : **PurgeManager.java** (methods to purge records to the database, and to the phone's memory), **PurgeService.java** (the purge service), **PurgeServiceManager.java** (class to instrument the PurgeService.java class), and **PurgeService.aidl** (interface of the PurgeService.java class).
+Contains classes : **PurgeManager.java** (methods to purge records to the database, and to the phone's memory), **PurgeService.java** (the purge service), **PurgeServiceManager.java** (class to instrument the PurgeService.java class), and **IPurgeService.aidl** (interface of the PurgeService.java class).
 
 ### Package .receiver
-TODO
+Contains classes : TelephoneCallReceiver.java (BroadcastReceiver to monitor different phone states).
 
 ### Package .recorder
-TODO
+Contains classes : **RecordFileMaker.java** (creates a new recording file), **RecordFileWriter.java** (saves the audio stream to a file), **RecordService.java** (the record service), **RecordServiceManager.java** (class to instrument the RecordService.java class), and **IRecordService.aidl** (interface of the RecordService.java class).
 
 ### Package .replayer
-TODO
+Contains classes : **Replayer.java** (activity for replaying a telephone recording), **ReplayFileDisplayer.java** (Graphical display of the visualizer), **ReplayFileReader.java** (verifies that the file to be replayed is valid), and **ReplayFileVisualizer.java** (visualizer corresponding to the replayed record).
 
 ### Package .sensor
 TODO
