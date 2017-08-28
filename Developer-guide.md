@@ -62,7 +62,7 @@ Contains classes : **Filters.java** (activity to see and interact with the list 
 Contains classes : **LocalizerManager.java** (manages the language to be used in the AC2RD software).
 
 ### Package .main
-Contains classes : **About.java** (PreferenceActivity displaying the licenses used by the AC2RD software as well as details about its current version.), **Home.java** (integrated into the tabhost of the Main.java class, it synthesizes the relevant information of the AC2RD software), **Preferences.java** (accessible from the slide bar, this is a PreferenceActivity allowing the setting of many options on the software), and **Records.java** (integrated into the tabhost of the Main.java class, this activity allows you to view all the records).
+Contains classes : **About.java** (PreferenceActivity displaying the licenses used by the AC2RD software as well as details about its current version), **Home.java** (integrated into the tabhost of the Main.java class, it synthesizes the relevant information of the AC2RD software), **Preferences.java** (accessible from the slide bar, this is a PreferenceActivity allowing the setting of many options on the software), and **Records.java** (integrated into the tabhost of the Main.java class, this activity allows you to view all the records).
 #### Package .main.description
 Contains classes : Description.java (adding a text description to a record).
 #### Package .main.license
@@ -73,13 +73,13 @@ Contains classes : TelephoneCallLogger.java (accessible from the slide bar, this
 Contains classes : Terms.java (accessible from About.java, this class displays the terms of use of the software).
 
 ### Package .monitoring
-TODO
+Contains classes : **MonitoringManager.java** (methods for retrieving information about the use of system resources by the software), **MonitoringService.java** (resource monitoring service used by the software), **MonitoringServiceManager.java** (class to instrument the MonitoringService.java class), and **MonitoringService.aidl** (interface of the MonitoringService.java class).
 
 ### Package .notifier
-TODO
+Contains classes : TelephoneCallNotifier.java (methods handling different software notifications).
 
 ### Package .purge
-TODO
+Contains classes : **PurgeManager.java** (methods to purge records to the database, and to the phone's memory), **PurgeService.java** (the purge service), **PurgeServiceManager.java** (class to instrument the PurgeService.java class), and **PurgeService.aidl** (interface of the PurgeService.java class).
 
 ### Package .receiver
 TODO
