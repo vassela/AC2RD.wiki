@@ -50,18 +50,19 @@
 # AC2RD Project
 
 ## Src folder
+Contains classes : **Acquitment.java** (activity requesting user acceptance of software license), **Main.java** (the main activity includes, through a tabhost, two other activities: Home.java and Records.java), and **SplashScreen.java** (the entry point of the software, it displays a short animation including the name of the AC2RD software).
 
 ### Package .database
 Contains classes : **DatabaseDefinition.java** (defines the names of tables and columns of the database), **DatabaseManager.java** (contains methods for querying the database), and **DatabaseProvider.java** (the database provider for a SQLite database).
 
 ### Package .filters
-Contains classes : **Filters.java** (activity to see and interact with the list of call filters), and **FiltersManager.java** (contains methods for managing call filters.).
+Contains classes : **Filters.java** (activity to see and interact with the list of call filters), and **FiltersManager.java** (contains methods for managing call filters).
 
 ### Package .localizer
-TODO
+Contains classes : **LocalizerManager.java** (manages the language to be used in the AC2RD software).
 
 ### Package .main
-TODO
+Contains classes : **About.java** (PreferenceActivity displaying the licenses used by the AC2RD software as well as details about its current version.), **Home.java** (integrated into the tabhost of the Main.java class, it synthesizes the relevant information of the AC2RD software), **Preferences.java** (accessible from the slide bar, this is a PreferenceActivity allowing the setting of many options on the software), and **Records.java** (integrated into the tabhost of the Main.java class, this activity allows you to view all the records).
 #### Package .main.description
 #### Package .main.license
 #### Package .main.logger
