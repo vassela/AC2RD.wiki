@@ -55,7 +55,7 @@
 Contains classes : **DatabaseDefinition.java** (defines the names of tables and columns of the database), **DatabaseManager.java** (contains methods for querying the database), and **DatabaseProvider.java** (the database provider for a SQLite database).
 
 ### Package .filters
-TODO
+Contains classes : **Filters.java** (activity to see and interact with the list of call filters), and **FiltersManager.java** (contains methods for managing call filters.).
 
 ### Package .localizer
 TODO
