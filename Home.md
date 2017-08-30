@@ -1,4 +1,4 @@
-Welcome to the AC2RD wiki!
+Welcome to the AC2RD wiki !
 
 # User manual
 This section details (from a user point of view) all the functionalities of the AC2RD software, and how to use it : [[click me|User-manual]]
